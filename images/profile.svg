@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Definitions of Gradients and Filters -->
+  <defs>
+    <!-- Background Radial Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#050811" />
+    </radialGradient>
+    
+    <!-- Neon Blue Gradient -->
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+
+    <!-- Neon Green Gradient -->
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <!-- Glowing Blue Filter -->
+    <filter id="glowBlue" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Glowing Green Filter -->
+    <filter id="glowGreen" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="500" height="500" fill="url(#bgGrad)" />
+
+  <!-- Data Grid Gridlines (Background) -->
+  <g stroke="#ffffff" stroke-width="0.5" opacity="0.08">
+    <line x1="50" y1="0" x2="50" y2="500" />
+    <line x1="100" y1="0" x2="100" y2="500" />
+    <line x1="150" y1="0" x2="150" y2="500" />
+    <line x1="200" y1="0" x2="200" y2="500" />
+    <line x1="250" y1="0" x2="250" y2="500" />
+    <line x1="300" y1="0" x2="300" y2="500" />
+    <line x1="350" y1="0" x2="350" y2="500" />
+    <line x1="400" y1="0" x2="400" y2="500" />
+    <line x1="450" y1="0" x2="450" y2="500" />
+    
+    <line x1="0" y1="50" x2="500" y2="50" />
+    <line x1="0" y1="100" x2="500" y2="100" />
+    <line x1="0" y1="150" x2="500" y2="150" />
+    <line x1="0" y1="200" x2="500" y2="200" />
+    <line x1="0" y1="250" x2="500" y2="250" />
+    <line x1="0" y1="300" x2="500" y2="300" />
+    <line x1="0" y1="350" x2="500" y2="350" />
+    <line x1="0" y1="400" x2="500" y2="400" />
+    <line x1="0" y1="450" x2="500" y2="450" />
+  </g>
+
+  <!-- Floating Binary Data -->
+  <g fill="#0ea5e9" font-family="Courier, monospace" font-size="12" opacity="0.25">
+    <text x="30" y="80">01101001</text>
+    <text x="400" y="90">10011100</text>
+    <text x="40" y="380">010110</text>
+    <text x="380" y="420">11010010</text>
+    <text x="410" y="220">f(x)=w.x+b</text>
+    <text x="20" y="210">y=σ(z)</text>
+  </g>
+
+  <!-- Neural Network Nodes Overlay (Background element) -->
+  <g opacity="0.3">
+    <!-- Connections -->
+    <line x1="120" y1="120" x2="200" y2="90" stroke="#0ea5e9" stroke-width="1.5" />
+    <line x1="200" y1="90" x2="280" y2="130" stroke="#10b981" stroke-width="1.5" />
+    <line x1="280" y1="130" x2="380" y2="100" stroke="#0ea5e9" stroke-width="1.5" />
+    <line x1="120" y1="120" x2="160" y2="220" stroke="#10b981" stroke-width="1.5" />
+    <line x1="280" y1="130" x2="320" y2="250" stroke="#0ea5e9" stroke-width="1.5" />
+    <line x1="160" y1="220" x2="320" y2="250" stroke="#10b981" stroke-width="1" stroke-dasharray="3,3" />
+
+    <!-- Node Circles -->
+    <circle cx="120" cy="120" r="6" fill="#0ea5e9" filter="url(#glowBlue)" />
+    <circle cx="200" cy="90" r="5" fill="#10b981" filter="url(#glowGreen)" />
+    <circle cx="280" cy="130" r="7" fill="#0ea5e9" filter="url(#glowBlue)" />
+    <circle cx="380" cy="100" r="4" fill="#10b981" filter="url(#glowGreen)" />
+    <circle cx="160" cy="220" r="5" fill="#10b981" filter="url(#glowGreen)" />
+    <circle cx="320" cy="250" r="6" fill="#0ea5e9" filter="url(#glowBlue)" />
+  </g>
+
+  <!-- Holographic Floating Charts -->
+  <g opacity="0.5" transform="translate(320, 280)">
+    <!-- Sine/Data wave -->
+    <path d="M 0,20 Q 20,5 40,25 T 80,15 T 120,30" fill="none" stroke="#10b981" stroke-width="2" filter="url(#glowGreen)" />
+    <circle cx="80" cy="22" r="3" fill="#10b981" />
+    <!-- Mini bar chart -->
+    <rect x="10" y="50" width="8" height="20" rx="2" fill="#0ea5e9" />
+    <rect x="23" y="40" width="8" height="30" rx="2" fill="#0ea5e9" />
+    <rect x="36" y="55" width="8" height="15" rx="2" fill="#10b981" />
+    <rect x="49" y="30" width="8" height="40" rx="2" fill="url(#blueGrad)" />
+  </g>
+
+  <!-- Female Scientist/Developer Avatar -->
+  <g transform="translate(110, 150)">
+    <!-- Aura/Back glow -->
+    <circle cx="140" cy="140" r="130" fill="#0ea5e9" opacity="0.1" filter="url(#glowBlue)" />
+    
+    <!-- Shoulders / Jacket -->
+    <path d="M 40,260 L 60,200 Q 80,180 140,180 Q 200,180 220,200 L 240,260 Z" fill="#0b1329" stroke="url(#blueGrad)" stroke-width="2" />
+    <path d="M 80,195 L 140,260 L 200,195" fill="none" stroke="#1e293b" stroke-width="1.5" />
+    
+    <!-- Neck -->
+    <rect x="125" y="150" width="30" height="35" fill="#fbcfe8" rx="5" />
+    
+    <!-- Head / Face -->
+    <path d="M 90,105 C 90,65 190,65 190,105 C 190,150 90,150 90,105 Z" fill="#fbcfe8" />
+    
+    <!-- Hair -->
+    <path d="M 85,110 C 80,50 200,50 195,110 C 205,170 190,180 185,180 C 180,140 180,95 140,95 C 100,95 100,140 95,180 C 90,180 75,170 85,110 Z" fill="#1e1b4b" />
+    <!-- Hair Front Bangs -->
+    <path d="M 95,95 C 110,75 140,75 140,95 C 140,75 170,75 185,95 C 160,80 120,80 95,95 Z" fill="#0f172a" />
+
+    <!-- Eyes (Cyber Tech Eyewear Glasses) -->
+    <!-- Eyes base -->
+    <ellipse cx="120" cy="115" rx="8" ry="4" fill="#1e1b4b" />
+    <ellipse cx="160" cy="115" rx="8" ry="4" fill="#1e1b4b" />
+    
+    <!-- Holographic Glasses Frame -->
+    <path d="M 100,112 L 180,112 C 185,112 185,125 180,125 L 150,125 C 145,120 135,120 130,125 L 100,125 C 95,125 95,112 100,112 Z" fill="none" stroke="#10b981" stroke-width="2.5" filter="url(#glowGreen)" />
+    <!-- Glasses lens glow -->
+    <path d="M 102,114 L 133,114 L 128,123 L 105,123 Z" fill="#10b981" opacity="0.3" />
+    <path d="M 147,114 L 178,114 L 175,123 L 152,123 Z" fill="#10b981" opacity="0.3" />
+
+    <!-- Smile -->
+    <path d="M 130,145 Q 140,153 150,145" fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <!-- Futuristic Corner Overlays (Sci-Fi Hud design) -->
+  <path d="M 20,50 L 20,20 L 50,20" fill="none" stroke="#0ea5e9" stroke-width="3" />
+  <path d="M 480,50 L 480,20 L 450,20" fill="none" stroke="#0ea5e9" stroke-width="3" />
+  <path d="M 20,450 L 20,480 L 50,480" fill="none" stroke="#10b981" stroke-width="3" />
+  <path d="M 480,450 L 480,480 L 450,480" fill="none" stroke="#10b981" stroke-width="3" />
+
+  <!-- Code elements on overlay -->
+  <text x="35" y="465" fill="#10b981" font-family="Courier, monospace" font-size="10" opacity="0.7">&lt;code&gt;</text>
+  <text x="415" y="465" fill="#0ea5e9" font-family="Courier, monospace" font-size="10" opacity="0.7">Srimathi.ai</text>
+</svg>
